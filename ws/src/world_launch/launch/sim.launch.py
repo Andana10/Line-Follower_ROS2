@@ -118,3 +118,4 @@ def generate_launch_description():
         TimerAction(period=4.0, actions=[follower]),
         rviz_node, image_view_node,
     ])
+
